@@ -1,29 +1,23 @@
-let a = 25;
 let btn =document.querySelector("#btn1");
 
 btn.onclick =()=>{
 console.log("button is clicked");
-a+=1;
+let a = 25;
+a++;
 console.log(a);
 }
-let Div01 = document.querySelector("#Div01");
+let Div = document.querySelector("#Div");
 
-Div01.onmouseover =()=>{
-    console.log("Your are inside the First Div");
-    a+=1;
-console.log(a);
-}
+// Div.onmouseover =()=>{
+//     console.log("Your are inside the second Div");
+// }
 let btn02 = document.querySelector(".btn02");
 
 btn02.onclick =()=>{
     console.log("button is clicked");
-    a+=1;
-console.log(a);
 }
-let Div02 = document.querySelector("#Div02");
+// let Div = document.querySelector("#Div");
 
-Div02.onmouseover = () => {
+Div.onmouseover = () => {
     console.log("Your are inside the second Div");
-a+=1;
-console.log(a);
 };
